@@ -176,9 +176,9 @@ For example when using our Quick usage grammar, this is the output when running 
 
 cleri_grammar_t * compile_grammar(void)
 {
-    cleri_t * r_name = cleri_regex(CLERI_GID_R_NAME, "^(?:\"(?:[^\"]*)\")+");
-    cleri_t * k_hi = cleri_keyword(CLERI_GID_K_HI, "hi", CLERI_CASE_INSENSITIVE);
-    cleri_t * START = cleri_sequence(
+    cleri_t *r_name = cleri_regex(CLERI_GID_R_NAME, "^(?:\"(?:[^\"]*)\")+");
+    cleri_t *k_hi = cleri_keyword(CLERI_GID_K_HI, "hi", CLERI_CASE_INSENSITIVE);
+    cleri_t *START = cleri_sequence(
         CLERI_GID_START,
         2,
         k_hi,

@@ -469,7 +469,7 @@ func {name}() *goleri.Grammar {{
             if not hasattr(elem, '_export_c'):
                 continue
             language.append(
-                '{indent}cleri_t * {name} = {value};'.format(
+                '{indent}cleri_t *{name} = {value};'.format(
                     indent=c_indent,
                     name=name,
                     value=elem._export_c(c_indent, indent, enums)))
